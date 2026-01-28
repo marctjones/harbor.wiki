@@ -6,6 +6,23 @@ Welcome to the Harbor wiki - documentation for the local desktop app framework.
 
 Harbor is an **Electron alternative** built in Rust that embeds the Servo rendering engine. It connects web frontends to local backends over Unix Domain Sockets (not TCP networking).
 
+## Current Status (January 2026)
+
+**Rigging Dependency (Phase 1): ✅ COMPLETE**
+- All Servo patches apply cleanly
+- ServoBuilder::with_connector() API ready
+- Ready for Harbor integration
+
+**Rigging Dependency (Phase 2): 🚧 IN PROGRESS**
+- Servoshell embedding code being integrated
+- Harbor blocked until Phase 2 complete
+
+**Harbor Status:**
+- Phase 1 (backend management): ✅ Complete
+- Phase 5 (Servo integration): ⏸️ Blocked (waiting on Rigging Phase 2)
+
+See [IMPLEMENTATION_PLAN.md](https://github.com/marctjones/harbor/blob/main/IMPLEMENTATION_PLAN.md)
+
 ## Quick Links
 
 - [[Architecture]] - How Harbor works
